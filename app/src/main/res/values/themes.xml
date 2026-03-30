@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sửa parent thành .NoActionBar để XÓA THÀNH ĐEN "Lab 9" -->
+    <style name="Theme.Baitapbuoi9" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#0B57D0</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
